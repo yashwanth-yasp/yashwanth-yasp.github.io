@@ -5,7 +5,7 @@ role: 'Developer'
 tech: ['Astro', 'GitHub']
 link: 'https://github.com/yashwanth-yasp/yashwanth-yasp.github.io'
 startDate: 'Feb 2026'
-commits: 50
+commits: 51
 featured: false
 ---
 
@@ -17,7 +17,7 @@ No description available
 
 ### Stats
 
-- **Commits:** 50
+- **Commits:** 51
 - **Stars:** 0
 - **Forks:** 0
 - **Language:** Astro
